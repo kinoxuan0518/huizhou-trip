@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 这一段是为了覆盖浏览器默认样式，防止白边 */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FAFAFA;
+}
